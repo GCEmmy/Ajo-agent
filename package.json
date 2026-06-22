@@ -1,0 +1,21 @@
+{
+  "name": "ajo-agent",
+  "version": "1.0.0",
+  "description": "Autonomous disbursement agent for Ajo rotating savings contract",
+  "main": "dist/ajo-agent.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/ajo-agent.js",
+    "dev": "ts-node ajo-agent.ts"
+  },
+  "dependencies": {
+    "@circle-fin/developer-controlled-wallets": "^10.6.0",
+    "dotenv": "^16.0.0",
+    "ethers": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.0.0",
+    "typescript": "^5.0.0"
+  }
+}
